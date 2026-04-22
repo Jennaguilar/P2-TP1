@@ -24,6 +24,10 @@ public class sistemaGestor {
      * 
      */
 
+     public String imprimirNombre(){
+    return "El nombre del Sistema Gestor es: " + MAX_CONECCIONES;
+   }
+
 
 
     
