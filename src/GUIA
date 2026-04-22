@@ -1,4 +1,7 @@
-Guía de Ejercicios: Fundamentos del Lenguaje y POO Avanzada (Actualizada) Sección 1: Creación de Clases, Encapsulación y Documentación Objetivo: Practicar la estructura básica de Java, el uso de modificadores, la protección de datos y las buenas prácticas de documentación.
+Guía de Ejercicios: 
+Fundamentos del Lenguaje y POO Avanzada (Actualizada) Sección 1: 
+Creación de Clases, Encapsulación y Documentación 
+Objetivo: Practicar la estructura básica de Java, el uso de modificadores, la protección de datos y las buenas prácticas de documentación.
 
 ● Ejercicio 1.1 (Creación de clases y comentarios): Crea una clase básica llamada SistemaGestor. Dentro de esta clase, utiliza comentarios de una sola línea (//) para explicar variables locales, comentarios de múltiples líneas (/* */) para describir un bloque de configuración, y comentarios de documentación (/** */ o Javadoc) justo antes de la declaración de la clase para describir su propósito. 
 
