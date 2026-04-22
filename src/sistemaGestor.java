@@ -12,5 +12,19 @@ public class sistemaGestor {
     /* valor maximo de conexiones permitidas en el sistema. Compartida por todas las instancias de sistemaGestor. No puede ser modificada.
      */
 
+    /**
+     * - static significa que este campo pertenece a la CLASE en sí misma,
+     *   no a cada objeto individual. No hace falta crear un objeto para usarlo:
+     *   puedes acceder con  SistemaGestor.MAX_CONEXIONES  directamente.
+     * 
+     * - final impide que el valor sea reasignado después de su declaración.
+     *   Si intentara escribir  MAX_CONEXIONES = 20;  en cualquier parte
+     *   del código, el compilador lanzaría un error inmediatamente.
+     *   el límite es siempre 10, sin excepciones.
+     * 
+     */
+
+
+
     
 }
